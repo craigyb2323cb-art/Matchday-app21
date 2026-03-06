@@ -1,0 +1,16 @@
+
+{
+"name": "Duke Sports TV",
+"short_name": "DukeSport",
+"start_url": "/",
+"display": "standalone",
+"background_color": "#0b1d3a",
+"theme_color": "#0072ff",
+"icons":[
+{
+"src":"assets/duke-logo.png",
+"sizes":"192x192",
+"type":"image/png"
+}
+]
+}
